@@ -46,6 +46,7 @@ const userShow = async (req, res) => {
                 message: "Invalid password"
             });
         }
+        
         const token = jwt.sign(
     {
         id: ru._id,
