@@ -1,10 +1,7 @@
 const model=require("../model/userModel");
 const bcrypt=require("bcrypt");
 const jwt = require("jsonwebtoken");
-const dotenv=require("dotenv");
 
-//env configure
-dotenv.config();
 
 const createUser= (req,res)=>{
     const{name,email,password}=req.body;
